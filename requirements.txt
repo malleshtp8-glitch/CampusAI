@@ -1,0 +1,6 @@
+streamlit
+google-genai
+scikit-learn
+pandas
+requests
+psutil
